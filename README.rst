@@ -8,8 +8,6 @@ BlueTracker
 .. image:: https://github.com/essel-dev/bluetracker-hass-mqtt/actions/workflows/pypi.yml/badge.svg
     :target: https://github.com/essel-dev/bluetracker-hass-mqtt/actions/workflows/pypi.yml
 
-|
-
 
 .. include_intro_start
 
@@ -25,8 +23,6 @@ See it in action:
 .. image:: https://raw.githubusercontent.com/essel-dev/bluetracker-hass-mqtt/main/docs/source/_static/example-mqtt.png
   :target: https://raw.githubusercontent.com/essel-dev/bluetracker-hass-mqtt/main/docs/source/_static/example-mqtt.png
   :alt: BlueTracker device state example
-
-|
 
 .. image:: https://raw.githubusercontent.com/essel-dev/bluetracker-hass-mqtt/main/docs/source/_static/example-attributes.png
   :target: https://raw.githubusercontent.com/essel-dev/bluetracker-hass-mqtt/main/docs/source/_static/example-attributes.png
