@@ -111,7 +111,7 @@ class MqttClient:
 
         _LOGGER.info('Reconnecting to MQTT broker...')
 
-    def _on_message(self, client: Client, userdata: Any, message: bytes) -> None:  # noqa: ARG002,ANN401  # type: ignore[no-untyped-def]
+    def _on_message(self, client: Client, userdata: Any, message: bytes) -> None:  # noqa: ARG002,ANN401
         """On message set Home Assistant status.
 
         When a PUBLISH message is received from the server.

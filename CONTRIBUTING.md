@@ -17,6 +17,10 @@ Install [uv](https://docs.astral.sh/uv/).
 
 ```sh
 curl -LsSf https://astral.sh/uv/install.sh | sh
+
+uv python install 3.11 3.12
+uv sync
+uv sync --upgrade
 ```
 
 #### Mosquitto
@@ -68,7 +72,7 @@ See [tox](pyproject.toml) for all test environments.
 Tox all:
 
 ```sh
-uvx tox
+uvx --with tox-uv tox
 ```
 
 Tox a specific environment:
