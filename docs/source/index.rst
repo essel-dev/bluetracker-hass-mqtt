@@ -7,8 +7,8 @@ BlueTracker Documentation
 =========================
 
 .. include:: ../../README.rst
-  :start-after: .. include_intro_start
-  :end-before: .. include_intro_end
+  :start-after: pypi.yml
+  :end-before: See it in action:
 
 
 Contents
