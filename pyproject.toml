@@ -20,7 +20,6 @@ classifiers = [
   'Programming Language :: Python :: 3.12',
   'Programming Language :: Python :: 3.13',
   'Typing :: Typed',
-  'License :: OSI Approved :: MIT License',
   'Operating System :: POSIX :: Linux',
 ]
 dynamic = ['version']
@@ -31,7 +30,8 @@ keywords = [
   'raspberry pi',
   'mqtt',
 ]
-license = {file = 'LICENSE'}
+license = 'MIT'
+license-files = ['LICENSE']
 readme = 'README.rst'
 requires-python = '>=3.11'
 

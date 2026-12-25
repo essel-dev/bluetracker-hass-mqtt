@@ -88,3 +88,12 @@ tox -e docs
 ```
 
 The HTML pages are in docs/build/html.
+
+#### Build
+
+Build the package and validate its metadata and README before releasing:
+
+```sh
+uvx --with build python -m build
+uvx twine check dist/*
+```
