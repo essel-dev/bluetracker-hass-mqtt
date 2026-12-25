@@ -19,6 +19,8 @@ classifiers = [
   'Programming Language :: Python :: 3.11',
   'Programming Language :: Python :: 3.12',
   'Programming Language :: Python :: 3.13',
+  'Programming Language :: Python :: 3.14',
+  'Programming Language :: Python :: 3.15',
   'Typing :: Typed',
   'Operating System :: POSIX :: Linux',
 ]
@@ -62,7 +64,7 @@ dev = [
 legacy_tox_ini = """
 	[tox]
 	envlist =
-		py{311,312,313}
+		py{311,312,313,314,315}
         ruff-format
 		ruff-lint
 		mypy
@@ -76,7 +78,7 @@ legacy_tox_ini = """
 	deps = coverage
 	commands =
 		coverage run -m unittest discover
-		py313: coverage report -m
+		py315: coverage report -m
 
 	[testenv:ruff-lint]
 	deps = ruff
@@ -110,7 +112,10 @@ legacy_tox_ini = """
 	[gh-actions]
 	python =
 		3.11: py311
-		3.13: py313, ruff-lint, ruff-format, mypy, darglint
+		3.12: py312
+		3.13: py313
+		3.14: py314
+		3.15: py315, ruff-lint, ruff-format, mypy, darglint
 """
 
 [tool.coverage.run]
