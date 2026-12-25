@@ -78,13 +78,13 @@ uvx --with tox-uv tox
 Tox a specific environment:
 
 ```sh
-uvx tox -e py314
+uvx --with tox-uv tox -e py314
 ```
 
 To generate documentation:
 
 ```sh
-tox -e docs
+uvx --with tox-uv tox -e docs
 ```
 
 The HTML pages are in docs/build/html.
